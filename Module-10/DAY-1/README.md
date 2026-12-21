@@ -19,8 +19,8 @@
  ```
 /*
 Program to implement a ARRAY LIST using Java
-Developed by: 
-RegisterNumber:  
+Developed by: Thameez Ahamed A
+RegisterNumber: 212224220116
 */
 ```
 

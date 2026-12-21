@@ -23,8 +23,8 @@ To Write a java program to compare two elements , if element is greater means di
  ```
 /*
 Program to implement a COMPARABLE & COMPARATOR INTERFACE using Java
-Developed by: 
-RegisterNumber:  
+Developed by: Thameez Ahamed A
+RegisterNumber: 212224220116
 */
 ```
 

@@ -20,8 +20,8 @@ j.	End the program.
  ```
 /*
 Program to implement a STRING WRITER
-Developed by: 
-RegisterNumber:  
+Developed by: Thameez Ahamed A
+RegisterNumber: 212224220116
 */
 ```
 
