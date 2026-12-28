@@ -16,19 +16,34 @@ b.	Create an object of ArrayOperation and call findMax() by passing the ArrayDat
 6.	End the program.
 
 
-
-## PROGRAM:
- ```
-/*
-Program to implement a HAS-A RelationShip
-Developed by: Thameez Ahamed A
-RegisterNumber: 212224220116
-*/
-```
-
 ## Sourcecode.java:
 
-
+```java
+import java.util.Scanner;
+class fun{
+    public static boolean isPal(String s)
+    {   
+        if(s.length() == 0 || s.length() == 1)
+            return true; 
+        if(s.charAt(0) == s.charAt(s.length()-1))
+        
+        return isPal(s.substring(1, s.length()-1));
+        return false;
+    }
+}
+public class ArrayProgram {
+    public static void main(String[] args)
+    {
+        Scanner scanner = new Scanner(System.in);
+        String string = scanner.nextLine();
+        fun obj=new fun();
+        if(obj.isPal(string))
+            System.out.println(string + " is a palindrome");
+        else
+            System.out.println(string + " is not a palindrome");
+    }
+}
+```
 
 
 
@@ -36,7 +51,7 @@ RegisterNumber: 212224220116
 
 ## OUTPUT:
 
-
+![Image](https://github.com/user-attachments/assets/6851b534-3885-4383-800b-c602c64db961)
 
 ## RESULT:
 Thus the java program to Find the Largest or Max Number in Array using has - a relationship was executed successfully. 
