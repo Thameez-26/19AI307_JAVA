@@ -33,16 +33,6 @@ To write a Java program to simulate this elevator logic for a given floor number
 
 
 
-## PROGRAM:
- ```
-/*
-Program to implement a conditional statement using Java
-Developed by: SHRAVANI M
-RegisterNumber: 212224230263
-
-
-*/
-```
 
 ## SOURCE CODE:
 
